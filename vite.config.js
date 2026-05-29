@@ -5,5 +5,5 @@ import react from '@vitejs/plugin-react'
 // e.g. if your repo is github.com/yourname/my-finance-app → base: '/my-finance-app/'
 export default defineConfig({
   plugins: [react()],
-  base: '/fintrack/',
+  base: '/financetracker2',
 })
